@@ -7,8 +7,8 @@ ModelHub Navigator is a Python command-line tool for browsing model and dataset 
 The goal is to make cross-platform repository browsing and selective downloads straightforward without requiring users to memorize two different sets of SDK APIs and command-line options.
 
 > **Project scope:** This README documents the ModelHub Navigator application itself. For platform-specific SDKs, official CLIs, cache locations, mirrors, and download mechanisms, see the separate guides:
-> - [ModelScope and Hugging Face Download Guide (English)](model_download_guide_zh_EN.md)
-> - [ModelScope 与 Hugging Face 下载指南（简体中文）](model_download_guide_zh_CN.md)
+> - [ModelScope and Hugging Face Download Guide (English)](docs/model_download_guide_zh_EN.md)
+> - [ModelScope 与 Hugging Face 下载指南（简体中文）](docs/model_download_guide_zh_CN.md)
 
 ---
 

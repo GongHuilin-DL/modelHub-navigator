@@ -7,8 +7,8 @@ ModelHub Navigator 是一个基于 Python 的命令行工具，用于浏览 Mode
 项目的目标是让用户不必记忆两套平台的下载 API 和命令参数，也能完成跨平台仓库浏览与选择性下载。
 
 > **项目定位**：本 README 介绍 ModelHub Navigator 软件本身。关于 ModelScope / Hugging Face 的 SDK、官方 CLI、缓存目录、镜像和平台下载机制，请阅读独立的下载指南：
-> - [ModelScope 与 Hugging Face 下载指南（简体中文）](model_download_guide_zh_CN.md)
-> - [ModelScope and Hugging Face Download Guide (English)](model_download_guide_zh_EN.md)
+> - [ModelScope 与 Hugging Face 下载指南（简体中文）](docs/model_download_guide_zh_CN.md)
+> - [ModelScope and Hugging Face Download Guide (English)](docs/model_download_guide_zh_EN.md)
 
 ---
 
