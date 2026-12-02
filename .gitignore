@@ -1,0 +1,100 @@
+# ============================================================
+# ModelHub Navigator
+# .gitignore
+# ============================================================
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Python build / distribution
+build/
+dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+
+# Python testing / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.dmypy.json
+.pyre/
+.ruff_cache/
+
+# IDE and editors
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# ModelScope / Hugging Face caches
+.cache/
+cache/
+modelscope_cache/
+huggingface_cache/
+.huggingface/
+.modelscope/
+
+# Downloaded models and datasets
+models/
+datasets/
+downloads/
+checkpoints/
+weights/
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.gguf
+*.onnx
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.log
+logs/
+
+# Download state / runtime files
+*.pid
+*.lock
+*.part
+*.incomplete
+download_state/
+.task_state/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS generated files
+Thumbs.db
+Desktop.ini

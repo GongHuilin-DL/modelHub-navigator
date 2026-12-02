@@ -1,0 +1,2 @@
+huggingface_hub>=1.0.0
+modelscope-hub>=0.7.2
